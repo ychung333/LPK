@@ -9,10 +9,11 @@ OUTPUT_DIR = ROOT / "music_png"
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-# 今回変換する5曲のみ
+# 今回変換する3曲
 TRACKS = [
-    "コードブラック",
-    "聖なる信仰",
+    "禁書目録",
+    "アポカリプス",
+    "クリムゾンカーニバル",
 ]
 
 success = 0
