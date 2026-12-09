@@ -11,8 +11,7 @@ OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # 今回変換する2曲
 TRACKS = [
-    "わが家",
-    "深夜のロンドン",
+    "ハードボイルドな探偵"
 ]
 
 success = 0
